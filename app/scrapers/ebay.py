@@ -1,7 +1,7 @@
 """
 eBay scraper.
 
-Layout (for notes):
+Layout (for notes) read dulu ya bro sis brader cuy:
 
   Search:    {base}/sch/i.html?_nkw={q}&_pgn={n}&_ipg={ipg}&_sop={sort}
   Category:  {base}/b/-/{cat}?_pgn={n}
